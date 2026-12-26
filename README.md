@@ -1,7 +1,7 @@
 ## Reversal Icon Theme
 A colorful design icon theme for linux desktops
 
-# Credits: Yeyushengfan258 (https://github.com/yeyushengfan258/Reversal-icon-theme)
+# Credits | [Yeyushengfan258](https://github.com/yeyushengfan258/Reversal-icon-theme)
 
 ## Install
 
